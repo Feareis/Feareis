@@ -20,24 +20,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚋 <a href="https://github.com/Feareis/greline">greline</a></h3>
-      <b>Grenoble's trams & buses, live on a map.</b><br>
-      Every vehicle moving along its real route, next departures, disrupted sections. Next.js + MapLibre on open data.<br><br>
-      <a href="https://greline.app">greline.app ↗</a>
-    </td>
-    <td width="50%" valign="top">
       <h3>🧩 <a href="https://github.com/Feareis/Orphan">orphan</a></h3>
       <b>The bus factor, made concrete.</b><br>
       Lists the files only one person really knows, ranked by risk. Reads git history only, so it works on any repo, code or infra.<br><br>
       <code>pipx install orphan</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/Feareis/Detress">Detress</a></h3>
       <b>Lightweight network detection & response.</b><br>
       Packet metadata capture (Scapy), a rule engine (FastAPI) and a small dashboard. Built for SOC training and blue-team labs.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧪 <a href="https://github.com/Feareis/Nodrift">NoDrift</a></h3>
       <b>Semantic versioning for LLM prompts.</b><br>
@@ -61,13 +55,11 @@ ops:      [Docker, PostgreSQL, Supabase, Grafana, Centreon, ITIL]
 ## 🎓 Certifications
 
 ![Cisco Junior Cybersecurity Analyst](https://img.shields.io/badge/Junior_Cybersecurity_Analyst-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Cisco Network Defense](https://img.shields.io/badge/Network_Defense-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![ANSSI SecNumacadémie](https://img.shields.io/badge/ANSSI_·_SecNumacadémie-000091?style=for-the-badge&logoColor=white)
 
 ## 🔭 Now
 
-<!-- Keep this list short and concrete; update it every month or two. -->
-- 🔨 Working on: **greline**
+<!-- List update every month or two. -->
 - ⚙️ Automating: the boring parts of my day-to-day ops work
 - 📚 Learning: Ansible and Terraform
 
